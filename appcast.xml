@@ -3,6 +3,14 @@
     <channel>
         <title>ScheduleList</title>
         <item>
+            <title>1.2.3</title>
+            <pubDate>Tue, 17 Nov 2026 22:20:55 +0000</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/MatthijsvanderPlas/ScheduleList-releases/releases/download/v1.2.3/ScheduleList-1.2.3.zip" length="3679188" type="application/octet-stream" sparkle:edSignature="qYSIpco95Vlow03WjY1XCkkk2u6SUn1EXrAQAYJsKB2gGJ5StvihA7Dh0GK2JQNfq3eepE9pZ/TjeVno3IjADw=="/>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Fri, 25 Sep 2026 17:58:03 +0000</pubDate>
             <sparkle:version>6</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/MatthijsvanderPlas/ScheduleList-releases/releases/download/v1.2.1/ScheduleList-1.2.1.zip" length="3670632" type="application/octet-stream" sparkle:edSignature="DtoGJ7csMCvakCqneUvCPCN+g6PEN6fbflsKyf5AVNvgVxeJognHBQuiB5sLf+hpmZ0cG0C1kOMgEwIPyQ4LAg=="/>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Fri, 25 Sep 2026 16:53:02 +0200</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/MatthijsvanderPlas/ScheduleList-releases/releases/download/v1.2.0/ScheduleList-1.2.0.zip" length="3781355" type="application/octet-stream" sparkle:edSignature="ds9I6pcCv6hKeNhzVPxlOZP9+QFY5pkujIyFAs6Y55Tw3t+PvnRi3YZvresuT1SeEBtqSiDhLYYiv158ixyrCQ=="/>
         </item>
     </channel>
 </rss>
