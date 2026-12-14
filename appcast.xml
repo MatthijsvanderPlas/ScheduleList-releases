@@ -3,6 +3,14 @@
     <channel>
         <title>ScheduleList</title>
         <item>
+            <title>1.5.0</title>
+            <pubDate>Mon, 14 Dec 2026 17:31:02 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/MatthijsvanderPlas/ScheduleList-releases/releases/download/v1.5.0/ScheduleList-1.5.0.zip" length="3126641" type="application/octet-stream" sparkle:edSignature="7haBMLDNYnP/wwlraCgSP06C+I8NEslXJftW7rEPxdfVHm7bBsE78rYWRcw6vXf7Jk4QgVh8lyCwX4OE5IPqBA=="/>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Mon, 14 Dec 2026 13:33:52 +0000</pubDate>
             <sparkle:version>11</sparkle:version>
